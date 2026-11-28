@@ -139,7 +139,7 @@ El esquema manuscrito del circuito, con $V_e$, $V_s$, $F_e$, $F_s$, $F_c$, nodos
 | $L$ | $100\,\mathrm{mH}$ | $500\,\mathrm{mH}$ |
 | $C$ | $100\,\mu\mathrm{F}$ | $100\,\mu\mathrm{F}$ |
 
-En el caso aumentan $R_2$ (resistencia periférica a la captación), $R_3$ (intercambio plasma–intersticio) y $L$ (retardo de la señalización), mientras que $R_1$ y $C$ se conservan.
+En el caso aumentan $R_2$ (resistencia periférica a la captación), $R_3$ (intercambio plasma–intersticio) y $L$ (retardo de la señalización), mientras que $R_1$ y $C$ se conservan. La justificación detallada de cada parámetro, el contraste entre analogías biofísicas y fenomenológicas, la comparación de señales de entrada y las limitaciones del modelo se desarrollan en [`Proyecto_latex.pdf`](./Proyecto_latex.pdf).
 
 [Volver al contenido](#contenido)
 
@@ -502,6 +502,7 @@ Al seguir como referencia la respuesta del control, el caso con controlador conv
 | Figura exportada por Python | [`step_python.pdf`](./step_python.pdf) |
 | Evidencia de sintonización | [`Ganancias.jpeg`](./Ganancias.jpeg) |
 | Análisis matemático manuscrito | [`Analisis_matematico.pdf`](./Analisis_matematico.pdf) |
+| Reporte técnico en LaTeX | [`Proyecto_latex.pdf`](./Proyecto_latex.pdf) |
 
 ### Verificación cruzada
 
@@ -599,6 +600,7 @@ flowchart TD
 
 **Etapa 4. Documentación**
 - [x] Incorporar el diagrama biológico (BioRender).
+- [x] Redactar el reporte técnico en LaTeX (`Proyecto_latex.pdf`).
 - [x] Documentar resultados, limitaciones y estructura del repositorio.
 - [x] Incorporar `CITATION.cff` con los datos del repositorio.
 
@@ -616,6 +618,7 @@ flowchart TD
 ├── Trejo23212239.pdf                      # Exportación del cuaderno
 ├── Trejo23212239.py                       # Implementación Python
 ├── Proyecto.slx                           # Modelo Simulink/Simscape
+├── Proyecto_latex.pdf                     # Reporte técnico en LaTeX (modelado cualitativo y justificación)
 ├── Analisis_matematico.pdf                # Análisis matemático manuscrito
 ├── CITATION.cff                           # Datos de citación
 ├── Diagrama_biologico.jpeg                # Diagrama biológico (BioRender)
